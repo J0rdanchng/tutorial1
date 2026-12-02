@@ -7,7 +7,7 @@ If you need to upload images, code, or other supporting files, please add them t
 
 Students may be called for an interview to explain and demonstrate their understanding of the submitted work. Failure to do so may result in disciplinary action.
 
-- [ ] AI assistance (such as GitHub Copilot or ChatGPT) **was properly used** in preparing this submission.
+- [x] AI assistance (such as GitHub Copilot or ChatGPT) **was properly used** in preparing this submission.
 - [ ] AI assistance **was not used** in preparing this submission.
 
 ### If AI was used, briefly describe how it assisted you
@@ -16,7 +16,7 @@ Students may be called for an interview to explain and demonstrate their underst
 
 ## Plagiarism Declaration
 
-- [ ] I declare that this submission is my own work and does not contain plagiarized content from other sources.
+- [x] I declare that this submission is my own work and does not contain plagiarized content from other sources.
 
 # Tutorial
 
@@ -123,6 +123,8 @@ Answer: I would ask classmates or an interviewer to find my skills and projects,
 ```
 
 Improvement: The navigation links let an interviewer jump directly to important sections instead of scrolling through the whole page.
+
+
 
 
 
